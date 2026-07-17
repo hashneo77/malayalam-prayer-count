@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Malayalam Prayer Count</string>
+    <string name="start_listening">Start Listening</string>
+    <string name="stop_listening">Stop Listening</string>
+    <string name="prayer_count">Prayer Count</string>
+    <string name="session_count">Session Count</string>
+    <string name="daily_count">Today\'s Count</string>
+    <string name="lifetime_count">Lifetime Count</string>
+    <string name="history">History</string>
+    <string name="statistics">Statistics</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="login">Login</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_with_email">Sign in with Email</string>
+    <string name="notification_channel_name">Prayer Listening</string>
+    <string name="notification_channel_desc">Notification for active prayer listening</string>
+    <string name="notification_title">Listening for prayers</string>
+    <string name="notification_text">Prayers counted: %d</string>
+    <string name="loading_model">Loading speech model…</string>
+    <string name="model_ready">Ready to listen</string>
+    <string name="permission_required">Microphone permission is required</string>
+</resources>

@@ -1,0 +1,21 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Whisper models — read-only for authenticated users
+    match /models/{modelFile} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // User audio (if cloud processing is used) — users own their recordings
+    match /audio/{userId}/{audioFile} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Deny all other access
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
